@@ -1,1 +1,3 @@
 1.1 QUESTION AND ANSWER
+|SI.NO|QUESTION|ANSWER|
+|1|Should the mechine
